@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberSec Password Strength Checker</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<h1>CyberSec Password Strength Checker</h1>
+
+<div class="password-container">
+    <div class="password-input-wrapper">
+        <input type="password" id="password" placeholder="Enter your password">
+        <i class="fas fa-eye" id="toggle-password"></i>
+    </div>
+
+    <div class="strength-bar">
+        <div class="strength-icons">
+            <i class="fas fa-lock" id="icon1"></i>
+            <i class="fas fa-lock" id="icon2"></i>
+            <i class="fas fa-lock" id="icon3"></i>
+            <i class="fas fa-lock" id="icon4"></i>
+        </div>
+        <div class="strength-bar-fill" id="strength-bar-fill"></div>
+    </div>
+
+    <button id="generate-btn"><i class="fas fa-key"></i> Generate Strong Password</button>
+    <p id="strength-text"></p>
+</div>
+
+<div class="about">
+    <img src="images/SmallSquareLogoJpg.jpg" alt="CyberSec Logo" class="profile-icon">
+    <h2>About CyberSec Team</h2>
+    <p>We help users create and evaluate strong passwords to enhance security online. This tool checks your password strength in real-time and provides secure suggestions.</p>
+</div>
+
+<!-- AI Face -->
+<div id="ai-face">
+    <div class="face">
+        <div class="eye left-eye"></div>
+        <div class="eye right-eye"></div>
+        <div class="mouth" id="mouth"></div>
+    </div>
+    <div class="face-msg" id="face-msg">Hi! I’m CyberSec!</div>
+</div>
+
+<footer>Developed by CyberSec Team</footer>
+</body>
+</html>
